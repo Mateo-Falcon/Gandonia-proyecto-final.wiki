@@ -136,12 +136,18 @@ Este sistema permitirá medir el avance real del proyecto día a día, garantiza
 Visual y Aspecto Gráfico
 En el apartado visual se centrará en un juego 2D, con perspectiva lateral plana, donde el jugador y los personajes solo podrán moverse de forma horizontal y la cámara será fija. El estilo artístico elegido es pixel art, donde un buen uso del mismo podrá resaltar la belleza del reino de Gandonia, con sus montañas, ríos y tierras fértiles.
 ![](https://github.com/Mateo-Falcon/Gandonia-proyecto-final/blob/main/imagenes/pixel-art-medieval.jpg)
+
+
 Estética de pixel art medieval, tomada del siguiente link: 
 [https://stockcake.com/i/medieval-pixel-kingdom_4237003_1884348.](https://stockcake.com/i/medieval-pixel-kingdom_4237003_1884348)
 ![](https://github.com/Mateo-Falcon/Gandonia-proyecto-final/blob/main/imagenes/yes-your-grace-trono.jpg?raw=true)
+
+
 De Yes, Your Grace: vista lateral, composición del salón del trono y estilo de interacción con personajes. Imagen tomada de Google Play Store.
 
 ![](https://github.com/Mateo-Falcon/Gandonia-proyecto-final/blob/main/imagenes/yes-your-grace-cuarto-real.jpg?raw=true)
+
+
 De Yes, Your Grace: vista lateral, composición del cuarto real y paneles de recursos y opciones. Imagen tomada de Google Play Store.
 
 
