@@ -135,13 +135,13 @@ Este sistema permitirá medir el avance real del proyecto día a día, garantiza
 ## 2.2 Bocetos y Gráficos
 Visual y Aspecto Gráfico
 En el apartado visual se centrará en un juego 2D, con perspectiva lateral plana, donde el jugador y los personajes solo podrán moverse de forma horizontal y la cámara será fija. El estilo artístico elegido es pixel art, donde un buen uso del mismo podrá resaltar la belleza del reino de Gandonia, con sus montañas, ríos y tierras fértiles.
-[](https://github.com/Mateo-Falcon/Gandonia-proyecto-final/blob/f711c91442f702247b2234abf9091b2d885941e4/imagenes/pixel-art-medieval.jpg)
+[](https://github.com/Mateo-Falcon/Gandonia-proyecto-final/blob/main/imagenes/pixel-art-medieval.jpg?raw=true)
 Estética de pixel art medieval, tomada del siguiente link: 
 [https://stockcake.com/i/medieval-pixel-kingdom_4237003_1884348.](https://stockcake.com/i/medieval-pixel-kingdom_4237003_1884348)
-[](https://github.com/Mateo-Falcon/Gandonia-proyecto-final/blob/f711c91442f702247b2234abf9091b2d885941e4/imagenes/yes-your-grace-trono.jpg)
+[](https://github.com/Mateo-Falcon/Gandonia-proyecto-final/blob/main/imagenes/yes-your-grace-trono.jpg?raw=true)
 De Yes, Your Grace: vista lateral, composición del salón del trono y estilo de interacción con personajes. Imagen tomada de Google Play Store.
 
-[](https://github.com/Mateo-Falcon/Gandonia-proyecto-final/blob/f711c91442f702247b2234abf9091b2d885941e4/imagenes/yes-your-grace-cuarto-real.jpg)
+[](https://github.com/Mateo-Falcon/Gandonia-proyecto-final/blob/main/imagenes/yes-your-grace-cuarto-real.jpg?raw=true)
 De Yes, Your Grace: vista lateral, composición del cuarto real y paneles de recursos y opciones. Imagen tomada de Google Play Store.
 
 
@@ -157,12 +157,12 @@ La trama gira en torno al rey Dalkion, un joven gobernante que no tuvo la sufici
 Mecánicas
 En el apartado técnico, el juego será controlado únicamente por el mouse y gestionado en gran medida por menús, contando con un menú central donde el jugador podrá iniciar el juego, cargar la partida y salir del juego. El juego se desarrollará principalmente en el salón del trono, donde tendrá una barra superior con indicadores de oro, comida y soldados, y a la derecha tendrá un ícono que desplegará un menú diplomático, donde se podrá ver las relaciones con otros gobernantes. En el cuarto real se podrá guardar y cargar partida y pasar de día, que guardará automáticamente el progreso
  
-[](https://github.com/Mateo-Falcon/Gandonia-proyecto-final/blob/f711c91442f702247b2234abf9091b2d885941e4/imagenes/ejemplo-distribucion-botones.png)
+[](https://github.com/Mateo-Falcon/Gandonia-proyecto-final/blob/main/imagenes/ejemplo-distribucion-botones.png?raw=true)
 ejemplo de distribución de paneles de recursos, opciones y diplomacia generado con IA.
 
 
 
-[](https://github.com/Mateo-Falcon/Gandonia-proyecto-final/blob/f711c91442f702247b2234abf9091b2d885941e4/imagenes/menu-principal.png)
+[](https://github.com/Mateo-Falcon/Gandonia-proyecto-final/blob/main/imagenes/menu-principal.png?raw=true)
 ejemplo del menú principal generado con IA, donde se ven las principales opciones de juego.
 
 Al abrir el juego, el usuario se encuentra con un menú central donde puede elegir entre tres opciones: iniciar una nueva partida de cero, cargar una partida guardada previamente o cerrar el juego.
