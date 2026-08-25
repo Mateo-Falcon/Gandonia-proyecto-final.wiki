@@ -190,6 +190,42 @@ Condición de Victoria: Para ganar el juego, el usuario deberá dialogar con est
 Derrota final: Si el rey extranjero rechaza la alianza, Dalkion se queda solo contra los bárbaros del norte, es derrocado y se termina la partida.
 Ante cualquier pantalla de derrota, el juego interrumpe el flujo principal y muestra un menú con tres botones físicos: cargar el último progreso desde SQLite para volver a intentarlo, regresar al menú principal del juego o cerrar la aplicación definitivamente.
 
+En cuanto a la base de datos a implementar, se regirá de la siguiente manera:
+## Base de datos mínima
+La base de datos planteada contará, mínimamente, con una tabla llamada "Partida", que incluirá el estado general del jugador, la jornada actual y las variables acumuladas del reino.
+### Tabla Partida
+- id_partida (INTEGER, PRIMARY KEY, AUTOINCREMENT): Identificador único de la partida guardada.
+- fecha_guardado (TEXT, NOT NULL): Marca temporal del momento del guardado. 
+- dia_actual (INTEGER, NOT NULL): Día en el que se encuentra el jugador (valores de 1 a 7).
+- oro (INTEGER, NOT NULL): Cantidad de oro disponible.
+- comida (INTEGER, NOT NULL): Unidades de alimento almacenadas.
+- soldados (INTEGER, NOT NULL): Cantidad de tropas defensivas.
+- legitimidad (INTEGER, NOT NULL): Porcentaje de apoyo político de Dalkion (0 a 100).
+
+## Base de datos deseable
+La base de datos deseable contará con una serie de tres tablas, incluida la tabla partida, agregando las tablas de diplomacia e historial_decision.
+### Tabla Diplomacia
+Guarda el estado de las relaciones bilaterales con las facciones y líderes extranjeros vecinos.
+- id_diplomacia (INTEGER, PRIMARY KEY, AUTOINCREMENT): Identificador del registro.
+- id_partida (INTEGER, NOT NULL, FOREIGN KEY): Referencia a la partida correspondiente.
+- faccion (TEXT, NOT NULL): Nombre del reino, tribu o ducado vecino.
+- nivel_relacion (INTEGER, NOT NULL): Valor numérico de relación (ej. -100 a 100).
+
+### Tabla Mision
+Registra el estado, progreso y seguimiento de las misiones temporales activas o finalizadas a lo largo de la partida.
+- id_mision (INTEGER, PRIMARY KEY, AUTOINCREMENT): Identificador único del registro de la misión.
+- id_partida (INTEGER, NOT NULL, FOREIGN KEY): Referencia a la partida correspondiente.
+- dia_inicio (INTEGER, NOT NULL): Día del juego (1 a 7) en el que el jugador aceptó la propuesta.
+- dias_duracion (INTEGER, NOT NULL): Cantidad de días requeridos para resolver el compromiso.
+- estado (TEXT, NOT NULL): Estado actual del compromiso ('ACTIVA', 'COMPLETADA', 'FALLADA').
+  
+### Tabla Historial_Decision
+Registra la resolución tomada por el jugador en cada propuesta o misión durante el desarrollo de la partida.
+- id_decision (INTEGER, PRIMARY KEY, AUTOINCREMENT): Identificador único del registro de la decisión.
+- id_partida (INTEGER, NOT NULL, FOREIGN KEY): Referencia a la partida correspondiente.
+- id_mision (INTEGER, NULL, FOREIGN KEY): Referencia opcional a la misión generada por la decisión (si aplica).
+- aceptada (INTEGER, NOT NULL): Elección del usuario (1 si aceptó, 0 si rechazó).
+- dia_tomada (INTEGER, NOT NULL): Día en que se tomó la elección.
 ## 3. Aportes 
 Si bien este proyecto toma como gran referencia mecánica y visual a videojuegos consolidados de gestión medieval como Yes, Your Grace, la propuesta de Gandonia introduce un enfoque propio, diseñado específicamente para ofrecer una experiencia equilibrada, ágil y con un fuerte sustento narrativo. Los principales aportes y diferencias de mi juego son:
 Una historia original y ambientación propia: A diferencia de otros juegos que proponen universos fantásticos genéricos, este proyecto construye el reino de Gandonia y la dinastía Gandas con un trasfondo maduro, inspirado libremente en un conflicto real y poco explorado en los videojuegos: la precoz y tensa ascensión al trono de Miguel I Romanov en Rusia. Toda la redacción de personajes (como el maestro Farlas, Jan o Edon), los nobles oportunistas y los conflictos con las tribus bárbaras del norte son completamente inventados y estructurados para sostener la tensión dramática del relato.
